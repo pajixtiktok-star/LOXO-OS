@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOXO OS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090914;color:white;
+ font-family:Arial,sans-serif;
+ padding:20px;
+}
+header{color:#a78bfa;font-size:30px;font-weight:bold}
+.card{
+ background:#19182d;border:1px solid #393454;
+ border-radius:18px;padding:20px;
+ margin:15px 0;
+}
+button{
+ background:#8060ed;color:white;border:0;
+ padding:13px;border-radius:12px;
+ margin:5px;font-weight:bold;
+}
+.alert{color:#ff596d}
+small{color:#aaa}
+</style>
+</head>
+<body>
+<header>LOXO OS 1.0</header>
+<p><small>YOUR PERSONAL OPERATING SYSTEM</small></p>
+
+<div class="card">
+<h2>🏠 Domovská obrazovka</h2>
+<p>Vítej v LOXO OS!</p>
+</div>
+
+<div class="card">
+<h2 class="alert">🚨 LOXO ALERT</h2>
+<p>Centrum krizových upozornění</p>
+<button onclick="alert('TEST: Toto není skutečné krizové varování!')">
+Otestovat upozornění
+</button>
+</div>
+
+<div class="card">
+<h2>🔐 LOXO SECURITY</h2>
+<p id="status">Účet je připraven.</p>
+<button onclick="login()">Simulovat nové přihlášení</button>
+</div>
+
+<div class="card">
+<h2>⚙️ Nastavení</h2>
+<button onclick="changeTheme()">Změnit motiv</button>
+</div>
+
+<script>
+function login(){
+ document.getElementById("status").innerText=
+ "TEST: Bylo zaznamenáno nové přihlášení!";
+ alert("LOXO SECURITY: Testovací upozornění!");
+}
+function changeTheme(){
+ document.body.style.background=
+ document.body.style.background== "black" ?
+ "#090914":"black";
+}
+</script>
+</body>
+</html>
